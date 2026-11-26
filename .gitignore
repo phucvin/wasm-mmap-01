@@ -1,0 +1,6 @@
+# Build artifacts
+guest/target/
+host/wasm_mmap_host
+
+# Downloaded Wasmtime C API (run `make setup` to fetch)
+third_party/
